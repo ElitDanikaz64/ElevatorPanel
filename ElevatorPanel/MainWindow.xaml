@@ -12,7 +12,7 @@
         <Style TargetType="TextBlock">
             <Setter Property="Margin" Value="8"/>
             <Setter Property="FontSize" Value="15"/>
-            <Setter Property="Background" Value="WhiteSmoke"/>
+            <Setter Property="Back  ground" Value="WhiteSmoke"/>
         </Style>
 
         <Style TargetType="Button">
@@ -36,6 +36,8 @@
             <TextBlock Text="{Binding FloorName}"/>
             <TextBlock Text="{Binding Message}"/>
             <TextBlock Text="{Binding DoorStatusMessage}"/>
+            <TextBlock Text="{Binding PassengerCount, StringFormat=Passengers: {0}}"/>
+            <TextBlock Text="{Binding TotalWeight, StringFormat=Weight: {0}}"/>
 
         </StackPanel>
 
