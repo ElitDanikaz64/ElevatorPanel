@@ -6,7 +6,29 @@
         xmlns:local="clr-namespace:ElevatorPanel"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
+    
     <Grid>
+        
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
 
+        <!--bal oldal-->        
+        <StackPanel Grid.Column="0">
+
+            <TextBlock Text="{Binding FloorName}"/>
+            <TextBlock Text="{Binding Message}"/>
+
+        </StackPanel>
+
+        <!--jobb oldal-->
+        <StackPanel Grid.Column="1">
+
+            <Button Command="{Binding UpCommand}" Content="Up"/>
+            <Button Command="{Binding DownCommand}" Content="Down"/>
+
+        </StackPanel>
+        
     </Grid>
 </Window>
